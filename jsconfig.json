@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "baseUrl": "/reselect-practice/"
+    "baseUrl": "src"
   },
   "include": ["src"]
 }
