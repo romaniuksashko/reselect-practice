@@ -1,0 +1,2 @@
+(this["webpackJsonpreselect-practice"]=this["webpackJsonpreselect-practice"]||[]).push([[0],{69:function(e,t,c){"use strict";c.r(t),c.d(t,"default",(function(){return n}));var r=c(3);function n(){return Object(r.jsx)("h1",{children:"404 \u0421\u0442\u043e\u0440\u0456\u043d\u043a\u0430 \u043d\u0435 \u0437\u043d\u0430\u0439\u0434\u0435\u043d\u0430 :("})}}}]);
+//# sourceMappingURL=404-view.42b1bb4f.chunk.js.map

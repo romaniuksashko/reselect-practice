@@ -1,0 +1,1 @@
+{"version":3,"sources":["views/NotFoundView.js"],"names":["NotFoundView"],"mappings":"uLAAe,SAASA,IACtB,OAAO","file":"static/js/404-view.42b1bb4f.chunk.js","sourcesContent":["export default function NotFoundView() {\n  return <h1>404 Сторінка не знайдена :(</h1>;\n}\n"],"sourceRoot":""}
